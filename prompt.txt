@@ -1,0 +1,1 @@
+Build a small Python program for the make.fun bounty u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268 that writes one funny excuse line, in the coffee machine's own voice, for being slow on a Monday morning, at most 160 characters, to entry.txt in MAKEFUN_OUTPUT_DIR.
